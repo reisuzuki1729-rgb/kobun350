@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>解法古文単語350 (No.51-140) 暗記アプリ</title>
+    <title>解法古文単語350 (No.51-170) 暗記アプリ</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- FontAwesome for icons -->
@@ -57,7 +57,7 @@
                 <div class="bg-amber-500 text-indigo-950 font-bold px-2 py-0.5 md:px-2.5 md:py-1 rounded-lg text-xs md:text-sm tracking-wider">
                     古文単語
                 </div>
-                <h1 class="font-serif-jp text-base md:text-xl font-bold tracking-wide">解法古文単語350 <span class="text-amber-400 text-xs md:text-base font-sans font-normal">(No.51-140)</span></h1>
+                <h1 class="font-serif-jp text-base md:text-xl font-bold tracking-wide">解法古文単語350 <span class="text-amber-400 text-xs md:text-base font-sans font-normal">(No.51-170)</span></h1>
             </div>
             <div class="flex items-center gap-2">
                 <!-- Google Form Link Button -->
@@ -108,11 +108,11 @@
                 <div class="flex flex-wrap items-center gap-3 w-full md:w-auto">
                     <label class="text-xs font-bold text-slate-500 uppercase tracking-wider whitespace-nowrap">表示対象:</label>
                     <select id="cardFilter" onchange="onCardFilterChange()" class="bg-slate-100 border border-slate-300 rounded-lg text-sm px-3 py-1.5 focus:ring-2 focus:ring-indigo-500 outline-none w-full sm:w-auto">
-                        <option value="all">全90語 (No.51 - 140)</option>
-                        <option value="part1">No.51 - 75</option>
-                        <option value="part2">No.76 - 100</option>
-                        <option value="part3">No.101 - 120</option>
-                        <option value="part4">No.121 - 140</option>
+                        <option value="all">全120語 (No.51 - 170)</option>
+                        <option value="part1">No.51 - 80 (30語)</option>
+                        <option value="part2">No.81 - 110 (30語)</option>
+                        <option value="part3">No.111 - 140 (30語)</option>
+                        <option value="part4">No.141 - 170 (30語)</option>
                         <option value="custom">番号を範囲指定</option>
                         <option value="unlearned">未習得・要復習のみ</option>
                         <option value="learned">習得済みのみ</option>
@@ -120,14 +120,14 @@
 
                     <!-- Custom Range Inputs (Cards) -->
                     <div id="cardCustomRangeBox" class="hidden flex items-center gap-1.5 text-xs">
-                        <input type="number" id="cardStartNo" min="51" max="140" value="51" class="w-16 bg-slate-50 border border-slate-300 rounded-lg p-1.5 text-center font-bold">
+                        <input type="number" id="cardStartNo" min="51" max="170" value="51" class="w-16 bg-slate-50 border border-slate-300 rounded-lg p-1.5 text-center font-bold">
                         <span>〜</span>
-                        <input type="number" id="cardEndNo" min="51" max="140" value="100" class="w-16 bg-slate-50 border border-slate-300 rounded-lg p-1.5 text-center font-bold">
+                        <input type="number" id="cardEndNo" min="51" max="170" value="170" class="w-16 bg-slate-50 border border-slate-300 rounded-lg p-1.5 text-center font-bold">
                         <button onclick="filterCards()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-2.5 py-1.5 rounded-lg transition">適用</button>
                     </div>
                 </div>
                 <div class="text-xs text-slate-500 font-medium w-full md:w-auto text-right" id="cardCounter">
-                    カード 1 / 90
+                    カード 1 / 120
                 </div>
             </div>
 
@@ -213,11 +213,11 @@
                     <div class="space-y-2">
                         <label class="block text-xs font-bold text-slate-600">出題範囲</label>
                         <select id="quizRangeSelect" onchange="toggleQuizCustomRange()" class="w-full bg-slate-100 border border-slate-300 rounded-xl text-sm p-2.5 font-medium outline-none focus:ring-2 focus:ring-indigo-500">
-                            <option value="all">全範囲 (No.51〜140)</option>
-                            <option value="part1">No.51〜75</option>
-                            <option value="part2">No.76〜100</option>
-                            <option value="part3">No.101〜120</option>
-                            <option value="part4">No.121〜140</option>
+                            <option value="all">全範囲 (No.51〜170)</option>
+                            <option value="part1">No.51〜80 (30語)</option>
+                            <option value="part2">No.81〜110 (30語)</option>
+                            <option value="part3">No.111〜140 (30語)</option>
+                            <option value="part4">No.141〜170 (30語)</option>
                             <option value="custom">番号を指定して出題</option>
                             <option value="unlearned">未習得・要復習のみ</option>
                         </select>
@@ -225,9 +225,9 @@
                         <!-- Custom Range Inputs (Quiz) -->
                         <div id="quizCustomRangeBox" class="hidden flex items-center justify-center gap-2 bg-slate-50 p-3 rounded-xl border border-slate-200 text-xs">
                             <span class="font-bold text-slate-600">No.</span>
-                            <input type="number" id="quizStartNo" min="51" max="140" value="51" class="w-20 bg-white border border-slate-300 rounded-lg p-2 text-center font-bold text-sm">
+                            <input type="number" id="quizStartNo" min="51" max="170" value="141" class="w-20 bg-white border border-slate-300 rounded-lg p-2 text-center font-bold text-sm">
                             <span class="font-bold text-slate-600">〜</span>
-                            <input type="number" id="quizEndNo" min="51" max="140" value="100" class="w-20 bg-white border border-slate-300 rounded-lg p-2 text-center font-bold text-sm">
+                            <input type="number" id="quizEndNo" min="51" max="170" value="170" class="w-20 bg-white border border-slate-300 rounded-lg p-2 text-center font-bold text-sm">
                         </div>
                     </div>
 
@@ -266,8 +266,9 @@
                         <select id="quizCount" class="w-full bg-slate-100 border border-slate-300 rounded-xl text-sm p-2.5 font-medium outline-none focus:ring-2 focus:ring-indigo-500">
                             <option value="10">10問</option>
                             <option value="20">20問</option>
+                            <option value="30" selected>30問</option>
                             <option value="50">50問</option>
-                            <option value="90">全90問</option>
+                            <option value="120">全120問</option>
                         </select>
                     </div>
                 </div>
@@ -441,7 +442,7 @@
                     <input type="text" id="searchInput" oninput="renderTable()" placeholder="単語・読み・現代語訳で検索..." class="w-full pl-9 pr-3 py-2 bg-slate-100 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-indigo-500 outline-none">
                 </div>
                 <div class="text-xs text-slate-500">
-                    全 <span id="list-count" class="font-bold text-indigo-600">90</span> 語中を表示
+                    全 <span id="list-count" class="font-bold text-indigo-600">120</span> 語中を表示
                 </div>
             </div>
 
@@ -482,7 +483,7 @@
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                     <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 text-center">
                         <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-1">総単語数</span>
-                        <span id="dash-total-count" class="text-2xl font-extrabold text-slate-800">90</span>
+                        <span id="dash-total-count" class="text-2xl font-extrabold text-slate-800">120</span>
                         <span class="text-xs text-slate-400"> 語</span>
                     </div>
                     <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-100 text-center">
@@ -500,7 +501,7 @@
                 <div class="space-y-2">
                     <div class="flex justify-between items-center text-xs font-bold">
                         <span class="text-slate-600">全体の進捗</span>
-                        <span id="dash-bar-text" class="text-indigo-600">0 / 90 習得</span>
+                        <span id="dash-bar-text" class="text-indigo-600">0 / 120 習得</span>
                     </div>
                     <div class="w-full bg-slate-100 h-4 rounded-full overflow-hidden border border-slate-200">
                         <div id="dash-progress-bar" class="bg-indigo-600 h-full duration-500 transition-all rounded-full" style="width: 0%"></div>
@@ -565,7 +566,7 @@
             <div class="space-y-3">
                 <div>
                     <label class="block text-xs font-bold text-slate-600 mb-1">タイトル</label>
-                    <input type="text" id="newsTitleInput" placeholder="例：🎉 単語No.101〜140を追加！" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-2.5 text-sm focus:ring-2 focus:ring-indigo-500 outline-none">
+                    <input type="text" id="newsTitleInput" placeholder="例：🎉 単語No.141〜170を追加！" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-2.5 text-sm focus:ring-2 focus:ring-indigo-500 outline-none">
                 </div>
                 <div>
                     <label class="block text-xs font-bold text-slate-600 mb-1">お知らせ本文</label>
@@ -581,7 +582,7 @@
 
     <!-- Footer -->
     <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-400">
-        解法古文単語350 (No.51 - 140) 完全対応暗記アプリ
+        解法古文単語350 (No.51 - 170) 完全対応暗記アプリ
     </footer>
 
     <!-- JAVASCRIPT LOGIC -->
@@ -677,7 +678,7 @@
         // Hook sync into local save function
         const originalSaveVocabData = window.saveVocabData;
         window.saveVocabData = function(shouldSyncCloud = true) {
-            localStorage.setItem('kobun_vocab_51_140_v9', JSON.stringify(vocabList));
+            localStorage.setItem('kobun_vocab_51_170_v10', JSON.stringify(vocabList));
             updateDashboard();
             if (shouldSyncCloud) {
                 syncToCloud();
@@ -784,12 +785,44 @@
             { id: 137, word: "くまなし", reading: "くまなし", meaning: "①曇りがない・明るい\n②行き届かないところがない・何でも知っている", origin: "陰・曇りがないこと。", example: "少し立ち出でさせ給ひて、くまなき月をごらんじ...", learned: false },
             { id: 138, word: "めやすし", reading: "めやすし", meaning: "①（見た目の）感じが良い", origin: "見て安心できる・見た目が良い。", example: "兵衛佐真文、御子の孫にて、品もいやしからず、かたちもめやすし。", learned: false },
             { id: 139, word: "はしたなし", reading: "はしたなし", meaning: "①中途半端だ\n②きまりが悪い\n③みっともない", origin: "端＝中途半端で居心地が悪い。", example: "帰るにも中途半端なので、命もなく出で立ち...", learned: false },
-            { id: 140, word: "こよなし", reading: "こよなし", meaning: "①格段に優れている\n②格段に劣っている\n③〔連用形「こよなく（う）」で〕格段に", origin: "段差が格段にあること。", example: "「やごとなき人の選へることは、格段に勝りけり。」", learned: false }
+            { id: 140, word: "こよなし", reading: "こよなし", meaning: "①格段に優れている\n②格段に劣っている\n③〔連用形「こよなく（う）」で〕格段に", origin: "段差が格段にあること。", example: "「やごとなき人の選へることは、格段に勝りけり。」", learned: false },
+
+            // --- 141 to 170 (New Added) ---
+            { id: 141, word: "しるし", reading: "しるし", meaning: "①はっきりしている", origin: "現代語の「いちじるしい〈著しい〉」と同じ漢字。連語「…もしるく」は「…なのは予想通りで」の意味。", example: "単衣うちかけたる几帳の隙間に、暗けれど、うちみじろき寄るけはひ、いとしるし。", learned: false },
+            { id: 142, word: "はかなし", reading: "はかなし", meaning: "①つまらない・取るに足りない\n②ちょっとした\n③はかない・頼りない・むなしい", origin: "「はか（果）」＋「無し」で、「成果が出ないマイナスの様子」を表す。", example: "人の命といふもの、はかなきものなり。", learned: false },
+            { id: 143, word: "びんなし", reading: "びんなし", meaning: "①不都合だ・具合が悪い\n②感心しない・けしからん・困る", origin: "「便」は都合の意。「便利じゃない」ことに客観的・主観的に用いる。", example: "人目多くてびんなければ、殿に帰り給ひて...", learned: false },
+            { id: 144, word: "わびし", reading: "わびし", meaning: "①つらい・心細い\n②みすぼらしい", origin: "物事が思い通りにならず気力や意志がなくなった「つらい」気持ちを表す。", example: "せまほしきこともえせずなどあるが、わびしうもあるかな。", learned: false },
+            { id: 145, word: "さうなし", reading: "そうなし", meaning: "①比べるものがない\n②ためらわない・言うまでもない\n③どれとも決まらない", origin: "「双無し（二つとない）」と「左右無し（左か右か決まらない・ためらわない）」の2系統。", example: "鳥には雉、さうなきものなり。", learned: false },
+            { id: 146, word: "けし", reading: "けし", meaning: "①異様だ・まちがっている", origin: "「異し」。主にマイナスの意味で「普通と違っている」状態。「けしからず」もほぼ同じマイナス強調。", example: "内には、いつしかけしかるものなど住みつきて...", learned: false },
+            { id: 147, word: "けやけし", reading: "けやけし", meaning: "①はっきりしている・きわだっている\n②異様だ・普通ではない", origin: "キラキラ目立つイメージ。プラス・マイナス両方の意味で用いる。", example: "人の言ふほどのこと、けやけくいなびがたくて...", learned: false },
+            { id: 148, word: "かしこし", reading: "かしこし", meaning: "①恐ろしい\n②おそれ多い・もったいない\n③優れている・利口だ・うまい\n④〔連用形「かしこく（う）」で〕たいそう・はなはだしく", origin: "自然や神仏など人間の力を超えたものにかしこまる気持ち。", example: "かしこき仰せ言をたびたびうけたまはりながら...", learned: false },
+            { id: 149, word: "うるさし", reading: "うるさし", meaning: "①うっとうしい・面倒だ\n②わざとらしい・いやみだ", origin: "語源は「うら〈心〉＋さし〈狭し〉」。心が圧迫されて狭くなるニュアンス。", example: "見苦しとて、人に書かするはうるさし。", learned: false },
+            { id: 150, word: "ことごとし", reading: "ことごとし", meaning: "①おおげさだ・仰々しい", origin: "「事事し」＝「物事がいっぱい、過剰にある感じ」。", example: "ことごとしからねど、限りなくおもしろき夜の御遊びなり。", learned: false },
+            { id: 151, word: "おぼつかなし", reading: "おぼつかなし", meaning: "①はっきりしない\n②不安だ\n③待ち遠しい", origin: "「おぼろ月夜」の「おぼ」＝ぼんやり。つかみどころのない不安・待ち遠しさ。", example: "都のおとづれ、いつしかおぼつかなきほどにしも...", learned: false },
+            { id: 152, word: "さかし", reading: "さかし", meaning: "①賢い・優れている\n②こざかしい・利口ぶっている", origin: "プラスの「賢い」とマイナスの「こざかしい」の二面性がある。", example: "昔、さかしき帝の御まつりごとの折には...", learned: false },
+            { id: 153, word: "あぢきなし", reading: "あじきなし", meaning: "①つまらない・どうしようもない\n②不快だ", origin: "どうにもならない事態に対して抱く、あきらめ・不本意な気持ち。", example: "すべて世にふることかひなく、あぢきなき心地いととする頃なり。", learned: false },
+            { id: 154, word: "かたはらいたし", reading: "かたわらいたし", meaning: "①みっともない\n②気の毒だ\n③きまりが悪い・恥ずかしい", origin: "「傍ら痛し」。そばで見ていて心がイタイという客観的・主観的評価。", example: "眠り入りて、いびきなどかたはらいたくするもあり。", learned: false },
+            { id: 155, word: "さうざうし", reading: "そうぞうし", meaning: "①寂しい・物足りない", origin: "あるはずのものがないという意味での「寂しい・物足りない」。", example: "権中納言のなきこそ、なほさうざうしけれ。", learned: false },
+            { id: 156, word: "ひとわろし", reading: "ひとわろし", meaning: "①体裁（外面）が悪い・みっともない", origin: "「人（＝世間体・他者）」＋「わろし（＝よくない）」。", example: "世のうきにつけて厭ふは、なかなか人わろきわざなり。", learned: false },
+            { id: 157, word: "いうなり", reading: "ゆうなり", meaning: "①優美だ\n②優れている\n③優しい", origin: "漢字の「優（＝豊かだ）」に「なり」がついた形容動詞。エレガントなイメージ。", example: "桜の花は優なるに、枝ざしのこはごはしく...", learned: false },
+            { id: 158, word: "えんなり", reading: "えんなり", meaning: "①華やかに美しい・優美だ\n②しっとりとした趣がある", origin: "「艶」＝輝くような美しさ、しっとり雰囲気のある美しい様子。", example: "荒れたる家の軒端より月さし入りて、梅香りつつ艶なり。", learned: false },
+            { id: 159, word: "ねんごろなり", reading: "ねんごろなり", meaning: "①丁寧だ・一生懸命だ\n②親しい・仲がよい", origin: "「念がこもっている」＝「心をこめている」様子。", example: "ねんごろに語らふ人の、かうて後、おとうれぬに...", learned: false },
+            { id: 160, word: "すずろなり・そぞろなり", reading: "すずろなり・そぞろなり", meaning: "①〔多く連用形「すずろに」で〕あてもない・なんとなく…だ\n②〔多く連用形「すずろに」で〕むやみやたらだ\n③思いがけない\n④関係ない", origin: "「漫ろなり」。つながりのない所からポッと現れるイメージ。", example: "昔、男、陸奥の国にすずろにゆきいたりにけり。", learned: false },
+            { id: 161, word: "きよらなり・けうらなり", reading: "きよらなり・きょうらなり", meaning: "①清らかで美しい", origin: "「第一級の美しさ」を表す言葉。光源氏やかぐや姫のイメージ。", example: "立てる人どもは、装束のきよらなること、物にも似ず。", learned: false },
+            { id: 162, word: "さらなり", reading: "さらなり", meaning: "①言うまでもない", origin: "「さら」は「今さら」なので、「今さらだ」→「言うまでもない」。", example: "夏は夜。月の頃はさらなり、闇もなほ、蛍の多く飛びちがひたる。", learned: false },
+            { id: 163, word: "まめなり", reading: "まめなり", meaning: "①まじめだ\n②実用的だ", origin: "「まめ」＝豆＝実（中身）がギッシリ詰まっている感じ。", example: "昔、男ありけり。いとまめにじちようにて、あだなる心なかりけり。", learned: false },
+            { id: 164, word: "あだなり", reading: "あだなり", meaning: "①無駄だ・いいかげんだ・一時的だ\n②浮気だ", origin: "「まめなり」の対義語。中身がスカスカで頼りないイメージ。", example: "昔、女の、あだなる男の形見とておきたる物どもを見て...", learned: false },
+            { id: 165, word: "あからさまなり", reading: "あからさまなり", meaning: "①ほんのちょっと・かりそめに\n②〔連用形「あからさまに」＋「も」＋打消表現で〕まったく", origin: "「離れる（あかる）」が語源。パッと離れる、ほんのちょっと。", example: "あからさまに物に行きて、夕方ぞ帰り来るべき。", learned: false },
+            { id: 166, word: "よし", reading: "よし", meaning: "①理由・手がかり・手段\n②由緒・風情\n③事情・旨", origin: "「由」。物事の本質に近寄せ、関係づけるもの。", example: "月を弓張といふは何の心ぞ。そのよしつかうまつれ。", learned: false },
+            { id: 167, word: "ちぎり", reading: "ちぎり", meaning: "①約束・前世からの約束\n②夫婦の縁", origin: "仏教思想に由来する「生まれる前から決まっている運命・約束」。", example: "昔の契りありけるによりてなむ、この世界にはまうで来たりける。", learned: false },
+            { id: 168, word: "しるし", reading: "しるし", meaning: "①効き目・霊験\n②前兆", origin: "名詞の「験・徴」。働きかけによってプラスに転換したこと・効き目。", example: "よろづの神仏に祈り申されけれども、そのしるしなし。", learned: false },
+            { id: 169, word: "さた", reading: "さた", meaning: "①評定・裁判\n②処置\n③命令\n④うわさ・評判", origin: "「沙汰」。砂金をすすいで選び分けることから「とりきめ」「裁判」「処置」へ派生。", example: "世鎮まり候ひなば、勅撰の御沙汰候はんずらん。", learned: false },
+            { id: 170, word: "ほい", reading: "ほい", meaning: "①本来の志・目的", origin: "「本意」の撥音（ん）が表記されない形。「不本意」の対義で本来の志。", example: "本意のごとくよき死をすべし。", learned: false }
         ];
 
         const DEFAULT_NEWS = [
-            { id: 1, date: "2026/11/04", title: "🎉 単語データ修正完了！", content: "No.113を「時にあって栄える」へと更新しました！No.131「（こちらが恥ずかしくなるほど相手が）立派だ・優れている」なども含め最新状態です！" },
-            { id: 2, date: "2026/11/04", title: "🎉 単語No.101〜140を追加！", content: "単語カードデータを大幅拡充！No.51〜140（全90単語）を写真通り正確に収録しました！81番「くもゐ」の校正も完了しています！" },
+            { id: 1, date: "2026/11/18", title: "🎉 30語ずつの範囲指定に対応＆No.141〜170追加！", content: "カード・テストの範囲指定を30語ずつ（51-80 / 81-110 / 111-140 / 141-170）で選べるようにアップデートしました！あわせてNo.141〜170の30単語を追加しています。" },
+            { id: 2, date: "2026/11/04", title: "🎉 単語データ修正完了！", content: "No.113を「時にあって栄える」へと更新しました！No.131「（こちらが恥ずかしくなるほど相手が）立派だ・優れている」なども含め最新状態です！" },
             { id: 3, date: "2026/11/04", title: "✍️ 記述（単語 ➔ 意味）テストを追加！", content: "クイズモードに「記述：単語 ➔ 現代語訳・意味」モードを追加しました！古文単語を見て、その意味を直接自分の言葉やひらがなで打つ実戦テストです！" }
         ];
 
@@ -839,7 +872,7 @@
         }
 
         function loadVocabData() {
-            const saved = localStorage.getItem('kobun_vocab_51_140_v9');
+            const saved = localStorage.getItem('kobun_vocab_51_170_v10');
             if (saved) {
                 try {
                     vocabList = JSON.parse(saved);
@@ -847,12 +880,26 @@
                     vocabList = [...DEFAULT_VOCAB];
                 }
             } else {
+                // 旧バージョンからの習得状況引き継ぎ処理
+                const oldSaved = localStorage.getItem('kobun_vocab_51_140_v9');
+                if (oldSaved) {
+                    try {
+                        const oldList = JSON.parse(oldSaved);
+                        const learnedSet = new Set(oldList.filter(v => v.learned).map(v => v.id));
+                        vocabList = DEFAULT_VOCAB.map(item => ({
+                            ...item,
+                            learned: learnedSet.has(item.id)
+                        }));
+                        saveVocabData(false);
+                        return;
+                    } catch(e) {}
+                }
                 vocabList = [...DEFAULT_VOCAB];
             }
         }
 
         function loadNewsData() {
-            const saved = localStorage.getItem('kobun_news_v3');
+            const saved = localStorage.getItem('kobun_news_v4');
             if (saved) {
                 try {
                     newsList = JSON.parse(saved);
@@ -865,20 +912,20 @@
         }
 
         window.saveVocabData = function(shouldSyncCloud = true) {
-            localStorage.setItem('kobun_vocab_51_140_v9', JSON.stringify(vocabList));
+            localStorage.setItem('kobun_vocab_51_170_v10', JSON.stringify(vocabList));
             updateDashboard();
         };
 
         function saveNewsData() {
-            localStorage.setItem('kobun_news_v3', JSON.stringify(newsList));
+            localStorage.setItem('kobun_news_v4', JSON.stringify(newsList));
             renderNews();
         }
 
         // Reset Data
         document.getElementById('resetDataBtn').addEventListener('click', () => {
             if (confirm("データを初期化しますか？")) {
-                localStorage.removeItem('kobun_vocab_51_140_v9');
-                localStorage.removeItem('kobun_news_v3');
+                localStorage.removeItem('kobun_vocab_51_170_v10');
+                localStorage.removeItem('kobun_news_v4');
                 vocabList = [...DEFAULT_VOCAB];
                 newsList = [...DEFAULT_NEWS];
                 saveVocabData(false);
@@ -941,7 +988,7 @@
             const dakutenMap = {
                 'か':'が', 'き':'ぎ', 'く':'ぐ', 'け':'げ', 'こ':'ご',
                 'さ':'ざ', 'し':'じ', 'す':'ず', 'せ':'ぜ', 'そ':'ぞ',
-                'た':'だ', 'ち':'ぢ', 'つ':'づ', 'て':'で', 'と':'と',
+                'た':'だ', 'ち':'ぢ', 'つ':'づ', 'て':'で', 'と':'ど',
                 'は':'ば', 'ひ':'び', 'ふ':'ぶ', 'へ':'べ', 'ほ':'ぼ',
                 'が':'か', 'ぎ':'き', 'ぐ':'く', 'げ':'け', 'ご':'こ',
                 'ざ':'さ', 'じ':'し', 'ず':'す', 'ぜ':'せ', 'ぞ':'そ',
@@ -1089,15 +1136,15 @@
         function updateFilteredCards() {
             const filter = document.getElementById('cardFilter').value;
             const startNo = parseInt(document.getElementById('cardStartNo').value) || 51;
-            const endNo = parseInt(document.getElementById('cardEndNo').value) || 140;
+            const endNo = parseInt(document.getElementById('cardEndNo').value) || 170;
 
             filteredIndices = [];
             vocabList.forEach((item, index) => {
                 if (filter === 'all') filteredIndices.push(index);
-                else if (filter === 'part1' && item.id >= 51 && item.id <= 75) filteredIndices.push(index);
-                else if (filter === 'part2' && item.id >= 76 && item.id <= 100) filteredIndices.push(index);
-                else if (filter === 'part3' && item.id >= 101 && item.id <= 120) filteredIndices.push(index);
-                else if (filter === 'part4' && item.id >= 121 && item.id <= 140) filteredIndices.push(index);
+                else if (filter === 'part1' && item.id >= 51 && item.id <= 80) filteredIndices.push(index);
+                else if (filter === 'part2' && item.id >= 81 && item.id <= 110) filteredIndices.push(index);
+                else if (filter === 'part3' && item.id >= 111 && item.id <= 140) filteredIndices.push(index);
+                else if (filter === 'part4' && item.id >= 141 && item.id <= 170) filteredIndices.push(index);
                 else if (filter === 'custom' && item.id >= startNo && item.id <= endNo) filteredIndices.push(index);
                 else if (filter === 'learned' && item.learned) filteredIndices.push(index);
                 else if (filter === 'unlearned' && !item.learned) filteredIndices.push(index);
@@ -1235,16 +1282,16 @@
             // Filter pool by chosen range
             let pool = [...vocabList];
             if (rangeType === 'part1') {
-                pool = pool.filter(v => v.id >= 51 && v.id <= 75);
+                pool = pool.filter(v => v.id >= 51 && v.id <= 80);
             } else if (rangeType === 'part2') {
-                pool = pool.filter(v => v.id >= 76 && v.id <= 100);
+                pool = pool.filter(v => v.id >= 81 && v.id <= 110);
             } else if (rangeType === 'part3') {
-                pool = pool.filter(v => v.id >= 101 && v.id <= 120);
+                pool = pool.filter(v => v.id >= 111 && v.id <= 140);
             } else if (rangeType === 'part4') {
-                pool = pool.filter(v => v.id >= 121 && v.id <= 140);
+                pool = pool.filter(v => v.id >= 141 && v.id <= 170);
             } else if (rangeType === 'custom') {
                 const s = parseInt(document.getElementById('quizStartNo').value) || 51;
-                const e = parseInt(document.getElementById('quizEndNo').value) || 140;
+                const e = parseInt(document.getElementById('quizEndNo').value) || 170;
                 pool = pool.filter(v => v.id >= s && v.id <= e);
             } else if (rangeType === 'unlearned') {
                 pool = pool.filter(v => !v.learned);
